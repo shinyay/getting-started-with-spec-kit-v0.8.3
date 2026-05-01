@@ -1,0 +1,57 @@
+remote_theme: shinyay/workshop-pages-theme
+
+title: "Getting Started with Spec Kit v0.8.3"
+description: "A hands-on workshop for Spec-Driven Development with Spec Kit v0.8.3 — 18 scenarios across 4 difficulty levels, plus the new subsystem model (Integrations / Extensions / Presets / Workflows)"
+url: "https://shinyay.github.io"
+baseurl: "/getting-started-with-spec-kit-v0.8.3"
+
+workshop:
+  title: "Getting Started with Spec Kit v0.8.3"
+  description: "Stop vibe coding. Start specifying. Learn Spec-Driven Development through 18 real-world scenarios — now with v0.8.3's Workflows, Catalogs, Presets, and Skills lifecycle."
+  category: devtools
+  tags:
+    - spec-driven-development
+    - copilot
+    - specification
+    - sdd
+    - spec-kit
+    - workflows
+    - extensions
+  difficulty: "Beginner to Expert"
+  duration: "90–120 min per scenario"
+  language: "Various (JavaScript, Node.js, Python)"
+  repo_url: "https://github.com/shinyay/getting-started-with-spec-kit-v0.8.3"
+  hub_url: "https://shinyay.github.io/awesome-shinyay-workshop/"
+  prerequisites:
+    - "A GitHub account with GitHub Copilot access"
+    - "A modern web browser (Chrome, Edge, Firefox, or Safari)"
+    - "No local installation required — runs in GitHub Codespaces"
+  show_toc: true
+  show_progress: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - slides/
+  - .devcontainer/
+  - .vscode/
+  - .editorconfig
+  - .marprc.yml
+  - .gitignore
+  - QR.png
+  - LICENSE
+  - "*.pdf"
+  - "*.py"
+  - "*.css"
+  - "*.sh"
+  - compose.yaml
+  - Dockerfile
+  - .env
+  - SLIDE-PLAN.md
+  - README.md
